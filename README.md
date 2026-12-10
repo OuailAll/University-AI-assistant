@@ -178,8 +178,8 @@ All hyperparameters are centralized in `config_ingest.py` for easy tuning:
 | `LLM_MODEL` | `qwen3.5:2b` | Local Ollama model used for query rewriting and answer generation. |
 | `CHUNK_SIZE` | `500` | Character length per chunk. Smaller = more precise search; larger = more surrounding context. |
 | `CHUNK_OVERLAP` | `100` | Shared characters between adjacent chunks to avoid splitting key sentences. |
-| `TOP_K` | `3` | Number of chunks retrieved from FAISS per query. |
-| `MIN_SCORE` | `0.2` | Minimum cosine similarity required to accept a chunk (filters out irrelevant results). |
+| `TOP_K` | `2` | Number of chunks retrieved from FAISS per query. |
+| `MIN_SCORE` | `0.3.5` | Minimum cosine similarity required to accept a chunk (filters out irrelevant results). |
 | `MAX_SENTENCES` | `2` | Maximum sentences retained per chunk after sentence-level ranking. |
 | `SENT_MIN_SCORE` | `0.4` | Similarity threshold for sentence filtering inside each chunk. |
 | `MAX_TURNS` | `3` | Number of recent conversation turns (`user` + `assistant` pairs) passed to the model. |
@@ -191,12 +191,15 @@ All hyperparameters are centralized in `config_ingest.py` for easy tuning:
 
 This project was developed collaboratively by:
 
-| Name | Role & Responsibilities | GitHub |
-| :--- | :--- | :--- |
-| **Member 1 Name** | Document Ingestion, Chunking & FAISS Indexing (`ingest.py`) | [@username1](https://github.com/username1) |
-| **Member 2 Name** | Retrieval Pipeline, Query Rewriting & Prompt Engineering (`rag.py`) | [@username2](https://github.com/username2) |
-| **Member 3 Name** | Streamlit Interface, Session State & UX (`app.py`) | [@username3](https://github.com/username3) |
-| **Member 4 Name** | Configuration Tuning, Testing & Documentation | [@username4](https://github.com/username4) |
+| Name | GitHub |
+| :--- | :--- |
+| **Salhi doua** | [@salhidoaa](https://github.com/salhidoaa) |
+| **Mohammed benslemane** | [@bm381](https://github.com/bm381) |
+| **Saida Hadjadj** |  |
+| **Talbi nour elyakine** |  [@NOUR1639](https://github.com/NOUR1639) |
+| **Nadji abd albasir** | |
+| **Hamadou abd el illahe** | [@Hjdjdbcbe](https://github.com/Hjdjdbcbe) |
+| **Allaoui Ouail Chaaraf Eddine** | [@OuailAll](https://github.com/OuailAll) |
 
 ---
 
