@@ -203,8 +203,9 @@ This project was developed collaboratively by:
 
 ---
 
-## 🔮 Notes & Future View
+## 📝 Notes 
 
 - **Hybrid Search (FAISS + BM25 with RRF):** Not used in this version because during testing on our trial dataset, dense semantic search retrieved the same `TOP_K` results as hybrid search.
 - **File Uploading:** End-user file uploading is intentionally disabled. Index and chunk generation are built strictly offline by the maintainers so that users interact only at query time. Allowing arbitrary user uploads would drift away from the core curated RAG concept and introduce risks such as indexing duplicate documents that already exist in the knowledge base.
 - **Future View:** This project is purely educational and has no commercial goals or plans for monetization. Consequently, active development may stop at this stage — the project served as an initial foundation and learning experience so that future work can be built with greater precision, organization, and stronger system engineering.
+- **PDF Files:** No PDF files are included in this repository due to privacy and data sensitivity reasons. The documents used during our testing are private and may contain sensitive information, so they were intentionally omitted.
