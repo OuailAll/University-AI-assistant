@@ -179,7 +179,7 @@ All hyperparameters are centralized in `config_ingest.py` for easy tuning:
 | `CHUNK_SIZE` | `500` | Character length per chunk. Smaller = more precise search; larger = more surrounding context. |
 | `CHUNK_OVERLAP` | `100` | Shared characters between adjacent chunks to avoid splitting key sentences. |
 | `TOP_K` | `2` | Number of chunks retrieved from FAISS per query. |
-| `MIN_SCORE` | `0.3.5` | Minimum cosine similarity required to accept a chunk (filters out irrelevant results). |
+| `MIN_SCORE` | `0.35` | Minimum cosine similarity required to accept a chunk (filters out irrelevant results). |
 | `MAX_SENTENCES` | `2` | Maximum sentences retained per chunk after sentence-level ranking. |
 | `SENT_MIN_SCORE` | `0.4` | Similarity threshold for sentence filtering inside each chunk. |
 | `MAX_TURNS` | `3` | Number of recent conversation turns (`user` + `assistant` pairs) passed to the model. |
