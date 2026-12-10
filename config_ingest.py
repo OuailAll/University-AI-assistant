@@ -9,7 +9,7 @@ INDEX_DIR = BASE_DIR / "faiss_index" # مكان حفظ الفهرس
 INDEX_DIR.mkdir(exist_ok=True)
 
 # نموذج Embeddings
-EMB_MODEL = "BAAI/bge-m3"     # غيّره لنموذج أقوى مثل "BAAI/bge-m3"
+EMB_MODEL = "BAAI/bge-m3"     # نموذج embidings
 LLM_MODEL = "qwen3.5:2b"
 CHUNK_SIZE = 500     # حجم المقطع بالحروف
 CHUNK_OVERLAP = 100  # تداخل بين المقاطع
